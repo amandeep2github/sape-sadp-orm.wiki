@@ -7,3 +7,7 @@ Most the application require their data to be persisted presenting challenge for
 The hibernate version used is:
 http://hibernate.org/orm/documentation/5.1/
 
+Helpful if have some knowledge of SQL and data modelling. Useful links
+http://docs.jboss.org/hibernate/orm/5.1/quickstart/html_single/#preface
+
+

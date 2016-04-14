@@ -1,4 +1,5 @@
 1. Creating tables from class files using hbm2ddl.auto
+
 Hibernate: drop table participant_table_per_hierarchy if exists
 Hibernate: drop sequence if exists hibernate_sequence
 Hibernate: create sequence hibernate_sequence start with 1 increment by 1

@@ -11,7 +11,10 @@ Helpful if have some knowledge of SQL and data modelling. Useful links
 http://docs.jboss.org/hibernate/orm/5.1/quickstart/html_single/#preface
 
 The code example uses H2 file based DB. The jar file is in lib folder. Connection parameters are in src/main/resources/hibernate.properties
+
 use jar file to connect to database as
 java -jar h2-1.4.191.jar 
 this will open browser based H2 Console which can be used for connecting and browsing the db.
 
+A short but good reference mapping inheritance to relational database using hibernate
+http://www.javatpoint.com/hibernate-inheritance-mapping-tutorial

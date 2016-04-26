@@ -1,3 +1,3 @@
 Maintaining data of consultants having their work experience and education details.
 
-![](sape-sadp-orm/docs/starUML/tablePerHierarchy.png)
+![Class diagram Inheritance](https://github.com/amandeep2github/sape-sadp-orm/blob/master/docs/starUML/tablePerHierarchy.png)

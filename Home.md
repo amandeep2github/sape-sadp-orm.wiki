@@ -18,3 +18,4 @@ this will open browser based H2 Console which can be used for connecting and bro
 
 A short but good reference mapping inheritance to relational database using hibernate
 http://www.javatpoint.com/hibernate-inheritance-mapping-tutorial
+

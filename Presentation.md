@@ -48,6 +48,7 @@ Tables for such mapping will be:
 
 e.g. for the above relation for fetching all the participants following query is used:
 
+
 select this_.id as id1_0_0_, this_.ins_ts as ins_ts2_0_0_, this_.date_joining as date_joi3_0_0_, this_.date_leaving as date_lea4_0_0_, this_.email as email5_0_0_, this_.upd_ts as upd_ts6_0_0_, this_.name as name7_0_0_, this_.phoneNumber as phoneNum8_0_0_, this_.title as title9_0_0_, this_.linked_in_url as linked_i1_2_0_, this_.rates_per_hour as rates_pe2_2_0_, this_.trainer_type as trainer_3_2_0_, this_.college as college1_1_0_, this_.degree as degree2_1_0_, this_.year_passing_out as year_pas3_1_0_, this_.clazz_ as clazz_0_ 
 from ( 
 
@@ -61,6 +62,7 @@ from trainer_table_per_concrete_class
 union all 
 
 select id, ins_ts, date_joining, date_leaving, email, upd_ts, name, phoneNumber, title, null as linked_in_url, null as rates_per_hour, null as trainer_type, college, degree, year_passing_out, 2 as clazz_ 
-from trainee_table_per_concrete_class 
+from trainee_table_per_concrete_class
 ) this_
+
 

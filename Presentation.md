@@ -1,4 +1,4 @@
-# Mapping Inheritance of Object Oriented classes to relational database tables.
+# Mapping Inheritance in Object Oriented classes to relational database tables.
 Relationship between classes in OO language can be of many types and one of that is inheritance. However on database the relation between tables does not have this concept of inheritance. The closest to inheritance is a relationship called 'weak entity' where a table does not has its own primary key.
 
 For this exercise will using following example which showing inheritance of classes in java.

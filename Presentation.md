@@ -81,6 +81,10 @@ left outer join trainer_table_per_subclass this_1_ on this_.id=this_1_.id
 left outer join trainee_table_per_subclass this_2_ on this_.id=this_2_.id**
 
 ## Using Criteria query
-The classes mapped using hibernate can use classes org.hibernate.Criteria and org.hibernate.criterion.* to fetch data from the database with added conditions
+The classes mapped using hibernate can use classes org.hibernate.Criteria and org.hibernate.criterion.* to fetch data from the database with added conditions. Criteria API supports Function chaining pattern which can be used to add Criterions to build complex criteria e.g.
+
+
+
+
 
 

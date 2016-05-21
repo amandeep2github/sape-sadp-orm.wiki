@@ -83,6 +83,16 @@ left outer join trainee_table_per_subclass this_2_ on this_.id=this_2_.id**
 ## Using Criteria query
 The classes mapped using hibernate can use classes org.hibernate.Criteria and org.hibernate.criterion.* to fetch data from the database with added conditions. Criteria API supports Function chaining pattern which can be used to add Criterions to build complex criteria e.g.
 
+    Criteria criteria = session.createCriteria(Trainer.class);
+    Criterion criterion1 = Restrictions.eq("name", "Amit");
+    Criterion criterion2 = Restrictions.eq("title", TITLE.SAL1);
+    criteria.add(criterion1);
+    criteria.add(criterion2);
+    criteria.list();
+    
+    is same as 		
+    
+    criteria.add(Restrictions.eq("name", "Amit")).add(Restrictions.eq("title", TITLE.SAL1)).list();
 
 
 

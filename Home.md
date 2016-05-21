@@ -29,3 +29,6 @@ Password: pwd
 
 A short but good reference mapping inheritance to relational database using hibernate
 http://www.javatpoint.com/hibernate-inheritance-mapping-tutorial
+
+For Criteria examples
+http://www.tutorialspoint.com/hibernate/hibernate_criteria_queries.htm

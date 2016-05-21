@@ -22,13 +22,10 @@ Saved Settings: Generic H2 Server
 
 Setting Name: Generic H2 Server
 
-Driver Class: org.h2.Driver
-
-JDBC URL: jdbc:h2:tcp://localhost/~/CodeConcepts/hibernate/sape-sadp-orm/db/h2db
-
-User Name: user
-
-Password: pwd
+Driver Class: org.h2.Driver  
+JDBC URL: jdbc:h2:tcp://localhost/~/CodeConcepts/hibernate/sape-sadp-orm/db/h2db  
+User Name: user  
+Password: pwd  
 
 A short but good reference mapping inheritance to relational database using hibernate
 http://www.javatpoint.com/hibernate-inheritance-mapping-tutorial

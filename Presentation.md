@@ -28,7 +28,7 @@ select this_.id as id2_0_0_, this_.ins_ts as ins_ts3_0_0_, this_.date_joining as
 
 Where for every class a table is made in db to represent this relation
 
-Pros and cons will in this case will opposite of pros and cons of table per hierarchy i.e.
+Pros and cons in this case will be opposite to pros and cons of table per hierarchy i.e.
 
 Pros: 
 No null values in the tables as each table is specific to only that class.

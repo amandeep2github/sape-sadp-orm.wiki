@@ -9,7 +9,7 @@ In a training management system, participants can be of two types
 
 ## Table per Hierarchy
 
-Where only table is made in db to represent this relation
+Where only one table is made in db to represent this relation
 
 Pros: 
 No joins or unions by hibernate while fetching data

@@ -27,6 +27,10 @@ JDBC URL: jdbc:h2:tcp://localhost/~/CodeConcepts/hibernate/sape-sadp-orm/db/h2db
 User Name: user  
 Password: pwd  
 
+e.g. on Window if the h2db is on path: D:\CodeConcepts\sapient\git\sape-sadp-orm\db
+then the jdbc url will be:
+jdbc:h2:tcp://localhost/D:/CodeConcepts/sapient/git/sape-sadp-orm/db/h2db
+
 A short but good reference mapping inheritance to relational database using hibernate
 http://www.javatpoint.com/hibernate-inheritance-mapping-tutorial
 
